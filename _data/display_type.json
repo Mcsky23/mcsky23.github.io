@@ -1,0 +1,70 @@
+{
+  "M": {
+    "advance": 8,
+    "path": "M0 1h1v1H0zM6 1h1v1H6zM0 2h2v1H0zM5 2h2v1H5zM0 3h1v1H0zM2 3h1v1H2zM4 3h1v1H4zM6 3h1v1H6zM0 4h1v1H0zM3 4h1v1H3zM6 4h1v1H6zM0 5h1v1H0zM6 5h1v1H6zM0 6h1v1H0zM6 6h1v1H6zM0 7h1v1H0zM6 7h1v1H6zM0 8h1v1H0zM6 8h1v1H6zM0 9h1v1H0zM6 9h1v1H6zM0 10h1v1H0zM6 10h1v1H6zM0 11h1v1H0zM6 11h1v1H6zM0 12h1v1H0zM6 12h1v1H6z"
+  },
+  "c": {
+    "advance": 7,
+    "path": "M1 5h4v1H1zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM0 8h1v1H0zM0 9h1v1H0zM0 10h1v1H0zM0 11h1v1H0zM5 11h1v1H5zM1 12h4v1H1z"
+  },
+  "s": {
+    "advance": 7,
+    "path": "M1 5h4v1H1zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM1 8h4v1H1zM5 9h1v1H5zM5 10h1v1H5zM0 11h1v1H0zM5 11h1v1H5zM1 12h4v1H1z"
+  },
+  "k": {
+    "advance": 7,
+    "path": "M0 1h1v1H0zM0 2h1v1H0zM0 3h1v1H0zM0 4h1v1H0zM0 5h1v1H0zM5 5h1v1H5zM0 6h1v1H0zM4 6h1v1H4zM0 7h1v1H0zM3 7h1v1H3zM0 8h3v1H0zM0 9h1v1H0zM2 9h1v1H2zM0 10h1v1H0zM3 10h1v1H3zM0 11h1v1H0zM4 11h1v1H4zM0 12h1v1H0zM5 12h1v1H5z"
+  },
+  "y": {
+    "advance": 7,
+    "path": "M0 5h1v1H0zM5 5h1v1H5zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM5 7h1v1H5zM0 8h1v1H0zM5 8h1v1H5zM1 9h5v1H1zM5 10h1v1H5zM5 11h1v1H5zM5 12h1v1H5zM0 13h1v1H0zM5 13h1v1H5zM1 14h4v1H1z"
+  },
+  "'": {
+    "advance": 2,
+    "path": "M0 1h1v1H0zM0 2h1v1H0zM0 3h1v1H0z"
+  },
+  " ": {
+    "advance": 4,
+    "path": ""
+  },
+  "b": {
+    "advance": 7,
+    "path": "M0 1h1v1H0zM0 2h1v1H0zM0 3h1v1H0zM0 4h1v1H0zM0 5h5v1H0zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM5 7h1v1H5zM0 8h1v1H0zM5 8h1v1H5zM0 9h1v1H0zM5 9h1v1H5zM0 10h1v1H0zM5 10h1v1H5zM0 11h1v1H0zM5 11h1v1H5zM0 12h5v1H0z"
+  },
+  "l": {
+    "advance": 4,
+    "path": "M0 1h2v1H0zM1 2h1v1H1zM1 3h1v1H1zM1 4h1v1H1zM1 5h1v1H1zM1 6h1v1H1zM1 7h1v1H1zM1 8h1v1H1zM1 9h1v1H1zM1 10h1v1H1zM1 11h1v1H1zM1 12h2v1H1z"
+  },
+  "o": {
+    "advance": 7,
+    "path": "M1 5h4v1H1zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM5 7h1v1H5zM0 8h1v1H0zM5 8h1v1H5zM0 9h1v1H0zM5 9h1v1H5zM0 10h1v1H0zM5 10h1v1H5zM0 11h1v1H0zM5 11h1v1H5zM1 12h4v1H1z"
+  },
+  "g": {
+    "advance": 7,
+    "path": "M1 5h5v1H1zM0 6h1v1H0zM5 6h1v1H5zM0 7h1v1H0zM5 7h1v1H5zM0 8h1v1H0zM5 8h1v1H5zM0 9h1v1H0zM5 9h1v1H5zM1 10h5v1H1zM5 11h1v1H5zM5 12h1v1H5zM0 13h1v1H0zM5 13h1v1H5zM1 14h4v1H1z"
+  },
+  ".": {
+    "advance": 2,
+    "path": "M0 12h1v1H0z"
+  },
+  "m": {
+    "advance": 8,
+    "path": "M0 5h3v1H0zM4 5h2v1H4zM0 6h1v1H0zM3 6h1v1H3zM6 6h1v1H6zM0 7h1v1H0zM3 7h1v1H3zM6 7h1v1H6zM0 8h1v1H0zM3 8h1v1H3zM6 8h1v1H6zM0 9h1v1H0zM3 9h1v1H3zM6 9h1v1H6zM0 10h1v1H0zM3 10h1v1H3zM6 10h1v1H6zM0 11h1v1H0zM3 11h1v1H3zM6 11h1v1H6zM0 12h1v1H0zM3 12h1v1H3zM6 12h1v1H6z"
+  },
+  "r": {
+    "advance": 6,
+    "path": "M0 5h1v1H0zM2 5h2v1H2zM0 6h2v1H0zM4 6h1v1H4zM0 7h1v1H0zM0 8h1v1H0zM0 9h1v1H0zM0 10h1v1H0zM0 11h1v1H0zM0 12h1v1H0z"
+  },
+  "?": {
+    "advance": 7,
+    "path": "M1 2h4v1H1zM0 3h1v1H0zM5 3h1v1H5zM5 4h1v1H5zM5 5h1v1H5zM4 6h1v1H4zM3 7h1v1H3zM2 8h1v1H2zM2 9h1v1H2zM2 12h1v1H2z"
+  },
+  "\u2019": {
+    "advance": 2,
+    "path": "M0 1h1v1H0zM0 2h1v1H0zM0 3h1v1H0z"
+  },
+  "\u2018": {
+    "advance": 2,
+    "path": "M0 1h1v1H0zM0 2h1v1H0zM0 3h1v1H0z"
+  }
+}

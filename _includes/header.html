@@ -1,0 +1,25 @@
+<header class="receiver panel">
+  <div class="window-bar masthead-bar" aria-hidden="true">
+    <span class="window-mark"></span><span class="window-grip"></span><span>{{ site.title | escape }}</span><span class="window-grip"></span><span class="window-mark"></span>
+  </div>
+  <div class="receiver-body">
+    <a class="site-display" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} — home">
+      <span class="spectrum" aria-hidden="true">
+        <i style="--level: 28%"></i><i style="--level: 48%"></i><i style="--level: 73%"></i><i style="--level: 91%"></i><i style="--level: 61%"></i><i style="--level: 43%"></i><i style="--level: 69%"></i><i style="--level: 83%"></i><i style="--level: 53%"></i><i style="--level: 35%"></i><i style="--level: 58%"></i><i style="--level: 39%"></i><i style="--level: 23%"></i>
+      </span>
+      <span class="display-text"><span class="site-name">{% include display-text.html text=site.title %}</span><span class="site-address">{% include display-text.html text=site.domain %}</span></span>
+    </a>
+    <nav class="display-social" aria-label="Social links">
+      <a href="https://github.com/{{ site.github_username | escape }}" aria-label="GitHub" title="GitHub">{% include social-icon.html name='github' %}</a>
+      <a href="https://twitter.com/{{ site.twitter_username | escape }}" aria-label="Twitter" title="Twitter">{% include social-icon.html name='twitter' %}</a>
+      <a href="mailto:{{ site.email | escape }}" aria-label="Email" title="Email">{% include social-icon.html name='email' %}</a>
+      <a href="{{ site.linkedin_url | escape }}" aria-label="LinkedIn" title="LinkedIn">{% include social-icon.html name='linkedin' %}</a>
+    </nav>
+  </div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}"{% if page.layout == 'custom_home' %} aria-current="page"{% endif %}>Posts</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ '/achievements/' | relative_url }}"{% if page.url == '/achievements/' %} aria-current="page"{% endif %}>Achievements</a>
+    <a class="nav-feed" href="{{ '/feed.xml' | relative_url }}">RSS <span aria-hidden="true">&nearr;</span></a>
+  </nav>
+</header>

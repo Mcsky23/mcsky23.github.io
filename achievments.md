@@ -2,14 +2,22 @@
 layout: page
 title: Achievements
 permalink: /achievements/
+sidebar: true
 ---
 
 Some contests and CTFs I scored decently in🤔 
 
 More can be seen on [**The Few Chosen**](https://ctftime.org/team/140885/) !
 
+### 2026
+- 🇷🇴Captain and tooling lead of ECSC 2026 team Romania
+- 🥇BitDefender Cyber Grand Prix - 1st place
+- 🥈ROCSC 2026 Finals - 2nd place
+
 ### 2025
-- TO BE UPDATED...
+- 🇷🇴Member of ECSC 2025 team Romania
+- 🥈BitDefender Cyber Grand Prix - 2nd place
+- ROCSC 2025 - 4th junior
 
 ### 2024
 - 🥇UNbreakable 2024 individual - 1st place

@@ -1,0 +1,14 @@
+<aside class="home-sidebar" aria-label="About the author and archive">
+  <section class="panel profile-panel">
+    <div class="window-bar"><h2>About</h2><span class="window-grip"></span></div>
+    <div class="profile-body">
+      <a class="profile-identity" href="{{ '/about/' | relative_url }}"><img src="{{ site.iconURL | relative_url }}" alt="" width="48" height="48"><span>{{ site.github_username }}</span></a>
+      <p>Independent Security Researcher<br>CTF player at <a href="https://ctftime.org/team/140885/">The Few Chosen</a></p>
+    </div>
+  </section>
+  <section class="panel archive-panel">
+    <div class="window-bar"><h2>Archive</h2><span class="window-grip"></span></div>
+    <nav class="archive-links" aria-label="Posts by year">{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}{% for year in years %}<a href="{{ '/' | relative_url }}#year-{{ year.name }}" data-archive-year="{{ year.name }}"><span>{{ year.name }}</span><span>{% if year.items.size < 10 %}0{% endif %}{{ year.items.size }}</span></a>{% endfor %}</nav>
+  </section>
+  <p class="sidebar-note"><a href="{{ '/about/' | relative_url }}">Contact</a></p>
+</aside>

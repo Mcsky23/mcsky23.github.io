@@ -23,14 +23,26 @@ domain: blog.mcsky.ro
 url: "https://blog.mcsky.ro" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: Mcsky231
 github_username:  Mcsky23
+linkedin_url: "https://www.linkedin.com/in/vlad-seba/"
 
 # Build settings
 markdown: kramdown
-theme: jekyll-theme-leaf
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - node_modules
 
 defaults:
   - scope:

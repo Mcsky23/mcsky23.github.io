@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% if page.sidebar %}<div class="home-grid">{% endif %}
+<section class="panel page-panel">
+  <div class="window-bar"><span class="window-mark"></span><span>{{ page.title | escape }}</span><span class="window-grip"></span><a href="{{ '/' | relative_url }}">All posts &larr;</a></div>
+  <div class="page-inner"><h1 class="page-title">{{ page.title | escape }}</h1><div class="prose">{{ content }}</div></div>
+</section>
+{% if page.sidebar %}{% include sidebar.html %}</div>{% endif %}

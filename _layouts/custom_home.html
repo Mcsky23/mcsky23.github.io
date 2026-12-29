@@ -1,30 +1,34 @@
 ---
 layout: default
 ---
-
-<div class="home">
-
-  {{ content }}
-
-  {% assign posts = site.posts %}
-
-
-  {%- if posts.size > 0 -%}
-    {%- if page.list_title -%}
-      <h2 class="post-list-heading">{{ page.list_title }}</h2>
-    {%- endif -%}
-    <div class="box home-box">
-      <div class="post-list">
-        {%- for post in posts -%}
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            <h3>{{ post.title | escape}}</h3>
-            ---------------------------------
-            <h4>{{ post.description | escape}}</h4>
-          </a>
-        {%- endfor -%}
+<div class="home-grid">
+  <section class="post-index panel" aria-labelledby="posts-heading" data-post-index>
+    <div class="window-bar"><span class="window-mark"></span><h1 id="posts-heading">Posts</h1><span class="window-grip"></span><span class="window-count">{% if site.posts.size < 10 %}0{% endif %}{{ site.posts.size }} entries</span></div>
+    <div class="index-controls" data-filter-controls hidden>
+      <div class="category-filters" role="group" aria-label="Filter posts by category">
+        <button type="button" data-category="all" aria-pressed="true">All</button>
+        {% assign categories = site.categories | sort %}
+        {% for category in categories %}<button type="button" data-category="{{ category[0] | escape }}" aria-pressed="false">{{ category[0] | capitalize | escape }}</button>{% endfor %}
       </div>
     </div>
-
-  {%- endif -%}
-
+    <div class="index-column-head" aria-hidden="true"><span>Title</span><span>Date</span></div>
+    <div class="post-list">
+      {% for post in site.posts %}
+      {% assign post_year = post.date | date: '%Y' %}
+      <article class="post-row" data-post data-category="{{ post.categories | join: ' ' | escape }}" data-year="{{ post_year }}"{% if post_year != previous_year %} id="year-{{ post_year }}"{% endif %}>
+        <div class="post-summary">
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+          {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+          <span class="post-category">{{ post.categories | join: ' / ' | escape }}</span>
+        </div>
+        <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}"><span>{{ post.date | date: '%d %b' }}</span><span>{{ post.date | date: '%Y' }}</span></time>
+      </article>
+      {% assign previous_year = post_year %}
+      {% endfor %}
+    </div>
+    <div class="empty-results" data-empty-results hidden><p>No posts found. Try another category.</p><button type="button" class="reset-filters" data-reset-filters>Clear filters</button></div>
+    <div class="index-status"><span data-result-count role="status" aria-live="polite">{{ site.posts.size }} entries</span><a href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS &nearr;</a></div>
+    {{ content }}
+  </section>
+  {% include sidebar.html %}
 </div>

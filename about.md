@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+sidebar: true
 ---
 
 ---
@@ -9,7 +10,7 @@ permalink: /about/
 
 CTF player @ [**The Few Chosen**](https://ctftime.org/team/140885/). 
 
-2nd year @ [Politehnica University of Bucharest](https://upb.ro/)
+3rd year @ [Politehnica University of Bucharest](https://upb.ro/)
 
 
 ---

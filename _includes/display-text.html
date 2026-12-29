@@ -1,0 +1,28 @@
+{%- assign display_characters = include.text | split: '' -%}
+{%- assign display_tracking = 1 -%}
+{%- assign display_width = 0 -%}
+{%- assign display_supported = true -%}
+{%- for character in display_characters -%}
+  {%- assign display_glyph = site.data.display_type[character] -%}
+  {%- if display_glyph -%}
+    {%- assign display_width = display_width | plus: display_glyph.advance -%}
+    {%- unless forloop.last -%}
+      {%- assign display_width = display_width | plus: display_tracking -%}
+    {%- endunless -%}
+  {%- else -%}
+    {%- assign display_supported = false -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if display_supported and display_width > 0 -%}
+  <span class="sr-only">{{ include.text | escape }}</span>
+  <svg class="display-lettering" viewBox="0 0 {{ display_width }} 16" width="{{ display_width }}" height="16" aria-hidden="true" focusable="false" fill="currentColor" shape-rendering="crispEdges">
+    {%- assign display_x = 0 -%}
+    {%- for character in display_characters -%}
+      {%- assign display_glyph = site.data.display_type[character] -%}
+      <path d="{{ display_glyph.path }}" transform="translate({{ display_x }} 0)"/>
+      {%- assign display_x = display_x | plus: display_glyph.advance | plus: display_tracking -%}
+    {%- endfor -%}
+  </svg>
+{%- else -%}
+  {{ include.text | escape }}
+{%- endif -%}

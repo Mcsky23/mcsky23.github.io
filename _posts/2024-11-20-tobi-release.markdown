@@ -2,7 +2,8 @@
 layout: post
 title:  "Meet tobi: a CLI tool designed to ease your CTF life"
 date:   2024-11-20 22:17:43 +0000
-categories: news
+categories: tools
+permalink: /news/2024/11/21/tobi-release.html
 description: "Organize your CTF workflow with tobi by letting it handle your workspace setup!"
 ---
 

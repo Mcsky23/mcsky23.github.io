@@ -1,0 +1,15 @@
+<div id="hyvor-talk-view"></div>
+<script>
+  var HYVOR_TALK_WEBSITE = {{ site.hyvor_talk_website_id | jsonify }};
+  var HYVOR_TALK_CONFIG = {
+    url: {{ page.url | absolute_url | jsonify }},
+    id: {{ page.id | jsonify }},
+    palette: {
+      accent: '#b5c986', accentText: '#141610',
+      footerHeader: '#25272d', footerHeaderText: '#b5b6b9',
+      box: '#202228', boxText: '#d2d2ce',
+      boxLightText: '#a2a39f', backgroundText: '#d2d2ce'
+    }
+  };
+</script>
+<script async src="https://talk.hyvor.com/web-api/embed"></script>
